@@ -1,0 +1,6 @@
+.env
+backend/.venv/
+data/qdrant/
+data/audio/
+__pycache__/
+data/chunks/

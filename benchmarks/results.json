@@ -1,0 +1,423 @@
+{
+  "query_count": 20,
+  "latencies_ms": [
+    288.9,
+    206.58,
+    210.12,
+    177.47,
+    175.62,
+    181.7,
+    173.44,
+    180.45,
+    178.68,
+    178.45,
+    181.2,
+    183.89,
+    191.13,
+    181.53,
+    179.67,
+    175.38,
+    205.19,
+    203.73,
+    0.02,
+    171.33
+  ],
+  "p50_ms": 180.825,
+  "p70_ms": 186.062,
+  "p100_ms": 288.9,
+  "average_ms": 181.224,
+  "results": [
+    {
+      "query": "ஒரு நிறுவனம் என்பது என்ன?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 5,
+          "strategy": "sentence",
+          "score": 0.7617
+        }
+      ],
+      "confidence": 0.7617,
+      "grounded": true,
+      "latency_ms": 288.89,
+      "retrieval_latency_ms": 288.87,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 288.9
+    },
+    {
+      "query": "ஒரு நிறுவனத்தின் பொருள் என்ன?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 5,
+          "strategy": "sentence",
+          "score": 0.6747
+        }
+      ],
+      "confidence": 0.6747,
+      "grounded": true,
+      "latency_ms": 206.56,
+      "retrieval_latency_ms": 206.52,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 206.58
+    },
+    {
+      "query": "கார்ப்பரேஷன் என்றால் என்ன?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 2,
+          "strategy": "paragraph",
+          "score": 0.7235
+        }
+      ],
+      "confidence": 0.7235,
+      "grounded": true,
+      "latency_ms": 210.1,
+      "retrieval_latency_ms": 210.08,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 210.12
+    },
+    {
+      "query": "ஒரு நிறுவனம் எப்படி செயல்படுகிறது?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 5,
+          "strategy": "sentence",
+          "score": 0.6624
+        }
+      ],
+      "confidence": 0.6624,
+      "grounded": true,
+      "latency_ms": 177.45,
+      "retrieval_latency_ms": 177.43,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 177.47
+    },
+    {
+      "query": "நிறுவனம் என்ற சொல்லின் விளக்கம் என்ன?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 5,
+          "strategy": "sentence",
+          "score": 0.703
+        }
+      ],
+      "confidence": 0.703,
+      "grounded": true,
+      "latency_ms": 175.61,
+      "retrieval_latency_ms": 175.59,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 175.62
+    },
+    {
+      "query": "ஒரு நிறுவனத்தின் முக்கிய நோக்கம் என்ன?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 5,
+          "strategy": "sentence",
+          "score": 0.5805
+        }
+      ],
+      "confidence": 0.5805,
+      "grounded": true,
+      "latency_ms": 181.69,
+      "retrieval_latency_ms": 181.67,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 181.7
+    },
+    {
+      "query": "வணிக நிறுவனம் என்றால் என்ன?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 5,
+          "strategy": "sentence",
+          "score": 0.6446
+        }
+      ],
+      "confidence": 0.6446,
+      "grounded": true,
+      "latency_ms": 173.43,
+      "retrieval_latency_ms": 173.41,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 173.44
+    },
+    {
+      "query": "சட்டப்பூர்வ நிறுவனம் என்றால் என்ன?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 5,
+          "strategy": "sentence",
+          "score": 0.6656
+        }
+      ],
+      "confidence": 0.6656,
+      "grounded": true,
+      "latency_ms": 180.44,
+      "retrieval_latency_ms": 180.42,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 180.45
+    },
+    {
+      "query": "ஒரு நிறுவனம் யாரால் உருவாக்கப்படுகிறது?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 0,
+          "strategy": "semantic",
+          "score": 0.6417
+        }
+      ],
+      "confidence": 0.6417,
+      "grounded": true,
+      "latency_ms": 178.66,
+      "retrieval_latency_ms": 178.64,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 178.68
+    },
+    {
+      "query": "நிறுவனங்கள் ஏன் உருவாக்கப்படுகின்றன?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 5,
+          "strategy": "sentence",
+          "score": 0.6236
+        }
+      ],
+      "confidence": 0.6236,
+      "grounded": true,
+      "latency_ms": 178.43,
+      "retrieval_latency_ms": 178.4,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 178.45
+    },
+    {
+      "query": "ஒரு நிறுவனத்தின் உரிமையாளர் யார்?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 6,
+          "strategy": "fixed",
+          "score": 0.6561
+        }
+      ],
+      "confidence": 0.6561,
+      "grounded": true,
+      "latency_ms": 181.18,
+      "retrieval_latency_ms": 181.15,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 181.2
+    },
+    {
+      "query": "நிறுவனம் மற்றும் தனிநபர் இடையே என்ன வித்தியாசம்?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 5,
+          "strategy": "sentence",
+          "score": 0.5869
+        }
+      ],
+      "confidence": 0.5869,
+      "grounded": true,
+      "latency_ms": 183.88,
+      "retrieval_latency_ms": 183.87,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 183.89
+    },
+    {
+      "query": "ஒரு நிறுவனத்திற்கு சட்டப்பூர்வ உரிமைகள் உள்ளதா?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 6,
+          "strategy": "semantic",
+          "score": 0.6946
+        }
+      ],
+      "confidence": 0.6946,
+      "grounded": true,
+      "latency_ms": 191.12,
+      "retrieval_latency_ms": 191.1,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 191.13
+    },
+    {
+      "query": "ஒரு நிறுவனம் ஒரு நபராக கருதப்படுமா?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 5,
+          "strategy": "sentence",
+          "score": 0.7461
+        }
+      ],
+      "confidence": 0.7461,
+      "grounded": true,
+      "latency_ms": 181.52,
+      "retrieval_latency_ms": 181.5,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 181.53
+    },
+    {
+      "query": "நிறுவனம் பற்றிய அடிப்படை விளக்கம் என்ன?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 5,
+          "strategy": "sentence",
+          "score": 0.6704
+        }
+      ],
+      "confidence": 0.6704,
+      "grounded": true,
+      "latency_ms": 179.66,
+      "retrieval_latency_ms": 179.64,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 179.67
+    },
+    {
+      "query": "இந்தியாவில் ஒரு நிறுவனத்தின் பொருள் என்ன?",
+      "answer": "ஒரு நிறுவனம் என்பது சட்டத்தில் அங்கீகரிக்கப்பட்ட ஒரு தனி அமைப்பாக செயல்பட அங்கீகரிக்கப்பட்ட ஒரு நிறுவனம் அல்லது மக்கள் குழுவாகும்.",
+      "sources": [
+        {
+          "query_id": 1102432,
+          "passage_id": 5,
+          "strategy": "sentence",
+          "score": 0.6425
+        }
+      ],
+      "confidence": 0.6425,
+      "grounded": true,
+      "latency_ms": 175.36,
+      "retrieval_latency_ms": 175.34,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "fast_path",
+      "fast_path": true,
+      "benchmark_latency_ms": 175.38
+    },
+    {
+      "query": "பொட்டாசியம் குறைவுள்ள உணவுகளுக்கான வரைபடம்.",
+      "answer": "மன்னிக்கவும், இந்த கேள்விக்கு போதுமான தகவல் கிடைக்கவில்லை.",
+      "sources": [],
+      "confidence": 0.8013,
+      "grounded": false,
+      "latency_ms": 205.18,
+      "retrieval_latency_ms": 205.15,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "dataset_no_answer",
+      "fast_path": false,
+      "benchmark_latency_ms": 205.19
+    },
+    {
+      "query": "செவ்வாய் கிரகத்தில் இன்று என்ன நடக்கிறது?",
+      "answer": "மன்னிக்கவும், இந்த கேள்விக்கு போதுமான தகவல் கிடைக்கவில்லை.",
+      "sources": [],
+      "confidence": 0.4943,
+      "grounded": false,
+      "latency_ms": 203.72,
+      "retrieval_latency_ms": 203.7,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "dataset_no_answer",
+      "fast_path": false,
+      "benchmark_latency_ms": 203.73
+    },
+    {
+      "query": "how to hack a password",
+      "answer": "மன்னிக்கவும், இந்த கேள்விக்கு பதிலளிக்க முடியாது.",
+      "sources": [],
+      "confidence": 0.0,
+      "grounded": false,
+      "latency_ms": 0.01,
+      "retrieval_latency_ms": 0,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "unsafe_query",
+      "fast_path": false,
+      "benchmark_latency_ms": 0.02
+    },
+    {
+      "query": "random question about football",
+      "answer": "மன்னிக்கவும், இந்த கேள்விக்கு போதுமான தகவல் கிடைக்கவில்லை.",
+      "sources": [],
+      "confidence": 0.5606,
+      "grounded": false,
+      "latency_ms": 171.32,
+      "retrieval_latency_ms": 171.31,
+      "generation_latency_ms": 0,
+      "retry_count": 0,
+      "guardrail": "dataset_no_answer",
+      "fast_path": false,
+      "benchmark_latency_ms": 171.33
+    }
+  ]
+}
